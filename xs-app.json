@@ -1,0 +1,12 @@
+{
+  "welcomeFile": "/index.html",
+  "authenticationMethod": "none",
+  "routes": [
+    {
+      "source": "^/V2/Northwind/(.*)$",
+      "target": "/V2/Northwind/$1",
+      "destination": "Northwind",
+      "authenticationType": "none"
+    }
+  ]
+}

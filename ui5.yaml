@@ -10,6 +10,9 @@ server:
       afterMiddleware: compression
       configuration:
         ignoreCertErrors: false
+        backend:
+          - path: /V2
+            url: https://northwind.dest
         ui5:
           path:
             - /resources
@@ -25,4 +28,3 @@ server:
       afterMiddleware: fiori-tools-appreload
       configuration:
         path: webapp
-
